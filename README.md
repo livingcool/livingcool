@@ -28,44 +28,18 @@ I lead [**RootedAI**](https://www.rootedai.co.in), building applied AI software,
 
 ### Selected Systems
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/livingcool/rooted-ai-solutions">RootedAI &amp; Rooted Inspect</a></h4>
-      <p>Industrial AI visual inspection and Applied ML engineering platform powering factory defect detection, CRM pipelines, and B2B AI deployments.</p>
-      <sub>Next.js · TypeScript · Supabase · Computer Vision</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/livingcool/Enterprise-Memory-Engine">Enterprise Memory Engine</a></h4>
-      <p>Full-stack company memory engine: multilingual <code>faster-whisper</code> transcription, <code>bge-small</code> embeddings, and <code>pgvector</code> RAG.</p>
-      <sub>FastAPI · Celery · Redis · pgvector · Ollama</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/livingcool/doc-ops-agent">DocSmith PR Agent</a></h4>
-      <p>Autonomous GitHub webhook agent that inspects push/PR diffs with Gemini, queries a FAISS store, and opens documentation PRs automatically.</p>
-      <sub>Python · Gemini · FAISS · GitHub Webhooks</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/livingcool/Multimodel-voicevideo-analyzer">Multimodal Voice/Video &amp; Cortex</a></h4>
-      <p>Async ingestion pipeline indexing dark data across video frames, OCR text, and regional audio (<code>Sarvam</code>) for searchable Q&amp;A.</p>
-      <sub>FastAPI · Celery · Redis · Sarvam · Streamlit</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/livingcool/AI_RAG_Model">Modular Multi-Format RAG</a></h4>
-      <p>Multi-format RAG ingesting PDFs, Excel workbooks, and OCR images into ChromaDB with confidence-scored citations.</p>
-      <sub>Python · Gemini LLM · Sentence-Transformers · ChromaDB</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/livingcool/virpo-sales-call-analysis">Virpo Sales Intelligence</a> &amp; <a href="https://github.com/livingcool/AirSync_CAIAS">AirSync</a></h4>
-      <p>Tamil/Tanglish sales-call analysis (<code>Sarvam STT + Gemini 2.5 Flash</code>) and real-time MediaPipe/OpenCV hand-gesture desktop control.</p>
-      <sub>TypeScript · Sarvam STT · MediaPipe · OpenCV</sub>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <a href="https://github.com/livingcool/rooted-ai-solutions"><img src="./assets/card-rootedai.svg" alt="RootedAI &amp; Rooted Inspect" width="49%" /></a>
+  <a href="https://github.com/livingcool/Enterprise-Memory-Engine"><img src="./assets/card-eme.svg" alt="Enterprise Memory Engine" width="49%" /></a>
+</div>
+<div align="center">
+  <a href="https://github.com/livingcool/doc-ops-agent"><img src="./assets/card-docsmith.svg" alt="DocSmith PR Agent" width="49%" /></a>
+  <a href="https://github.com/livingcool/Multimodel-voicevideo-analyzer"><img src="./assets/card-multimodal.svg" alt="Multimodal Voice &amp; Cortex" width="49%" /></a>
+</div>
+<div align="center">
+  <a href="https://github.com/livingcool/AI_RAG_Model"><img src="./assets/card-rag.svg" alt="Modular Multi-Format RAG" width="49%" /></a>
+  <a href="https://github.com/livingcool/virpo-sales-call-analysis"><img src="./assets/card-virpo.svg" alt="Virpo AI &amp; AirSync CV" width="49%" /></a>
+</div>
 
 <br />
 

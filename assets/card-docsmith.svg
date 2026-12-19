@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 584 210" width="100%" role="img" aria-label="DocSmith PR Agent">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FAFAFB"/>
+    </linearGradient>
+    <radialGradient id="spot" cx="90%" cy="0%" r="70%">
+      <stop offset="0%" stop-color="#FF6A3D" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.4; }
+      }
+      .pdot { animation: pulseDot 2.8s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="582" height="208" rx="16" fill="url(#bg)" stroke="#E4E4E7" stroke-width="1.5"/>
+  <rect x="1" y="1" width="582" height="208" rx="16" fill="url(#spot)"/>
+
+  <!-- Header Strip -->
+  <circle cx="34" cy="34" r="4" fill="#FF6A3D" class="pdot"/>
+  <text x="48" y="38" fill="#71717A" class="mono" font-size="12" font-weight="600" letter-spacing="0.6">03 / AUTONOMOUS OPS</text>
+
+  <!-- Status + Open Icon -->
+  <rect x="466" y="21" width="88" height="24" rx="12" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="510" y="37" text-anchor="middle" fill="#3F3F46" class="mono" font-size="11.5" font-weight="600">AGENT ↗</text>
+
+  <!-- Title -->
+  <text x="28" y="80" fill="#09090B" class="sans" font-size="22" font-weight="700" letter-spacing="-0.4">DocSmith PR Agent</text>
+
+  <!-- Description -->
+  <text x="28" y="110" fill="#52525B" class="sans" font-size="14.5">GitHub webhook agent inspecting PR diffs</text>
+  <text x="28" y="132" fill="#52525B" class="sans" font-size="14.5">via Gemini + FAISS to auto-open doc PRs.</text>
+
+  <!-- Pill Tags -->
+  <rect x="28" y="156" width="74.4" height="28" rx="8" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="65.2" y="174" text-anchor="middle" fill="#27272A" class="mono" font-size="12" font-weight="500">Python</text>
+  <rect x="110.4" y="156" width="74.4" height="28" rx="8" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="147.60000000000002" y="174" text-anchor="middle" fill="#27272A" class="mono" font-size="12" font-weight="500">Gemini</text>
+  <rect x="192.8" y="156" width="66" height="28" rx="8" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="225.8" y="174" text-anchor="middle" fill="#27272A" class="mono" font-size="12" font-weight="500">FAISS</text>
+  <rect x="266.8" y="156" width="91.2" height="28" rx="8" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="312.40000000000003" y="174" text-anchor="middle" fill="#27272A" class="mono" font-size="12" font-weight="500">Webhooks</text>
+</svg>
