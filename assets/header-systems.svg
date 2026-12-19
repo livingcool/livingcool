@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 46" width="100%" role="img" aria-label="01 // SELECTED SYSTEMS">
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="1198" height="44" rx="12" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1.4"/>
+  <circle cx="26" cy="23" r="4" fill="#FF6A3D"/>
+  <text x="42" y="27" fill="#09090B" class="mono" font-size="13" font-weight="700" letter-spacing="0.8">01 // SELECTED SYSTEMS</text>
+  <text x="1174" y="27" text-anchor="end" fill="#71717A" class="mono" font-size="12" font-weight="500">6 PRODUCTION SYSTEMS</text>
+</svg>

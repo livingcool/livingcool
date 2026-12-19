@@ -25,6 +25,19 @@ jobs:
             dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=#FF6A3D&color_dots=#EBEDF0,#FFE4D6,#FFB49A,#FF8559,#FF6A3D
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#FF6A3D&color_dots=#161B22,#27272A,#52525B,#EA580C,#FF6A3D
 
+      - name: Wrap light snake SVG in white Day Theme card
+        run: |
+          node -e '
+            const fs = require("fs");
+            const p = "dist/github-contribution-grid-snake.svg";
+            let svg = fs.readFileSync(p, "utf8");
+            svg = svg.replace(
+              "</style>",
+              "</style><rect x=\"-15\" y=\"-31\" width=\"878\" height=\"190\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#E4E4E7\" stroke-width=\"1.5\"/>"
+            );
+            fs.writeFileSync(p, svg, "utf8");
+          '
+
       - name: Push snake SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
