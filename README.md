@@ -78,5 +78,5 @@ I lead [**RootedAI**](https://www.rootedai.co.in), building applied AI software,
 <br />
 
 <div align="center">
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/livingcool/livingcool/output/github-contribution-grid-snake.svg" width="100%" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/livingcool/livingcool/output/github-contribution-grid-snake.svg?v=2" width="100%" />
 </div>
