@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://www.rootedai.co.in/ganesh-k">
-    <img src="./assets/hero-linear.svg" alt="Ganesh Khovalan — Founder at RootedAI | Applied AI & ML Systems" width="100%" />
+    <img src="./assets/hero-day.svg" alt="Ganesh Khovalan — Founder at RootedAI | Applied AI &amp; ML Systems" width="100%" />
   </a>
 </div>
 
